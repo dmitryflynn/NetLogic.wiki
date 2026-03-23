@@ -7,7 +7,9 @@ NetLogic is a professional-grade network security reconnaissance tool that repla
 * [[Installation & Setup]]
 * [[Command Line Usage]]
 * [[Scanner Modules (SSL, DNS, OSINT)]]
+* [[Technology Stack & WAF Fingerprinting]]
 * [[Vulnerability & CVE Coverage]]
+
 
 ## Quick Concept
 Most scanners stop at port discovery. NetLogic goes further by fingerprints running services and querying the **live NIST NVD API** for matching CVEs, while also checking the **CISA KEV** catalog for actively exploited vulnerabilities.
